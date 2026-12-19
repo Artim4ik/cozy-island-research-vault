@@ -1,0 +1,5 @@
+source_archive,archive_path,relative_path,distribution,kind,section,bytes,sha256
+fwjelaa-vault-0.1.0-new.zip,fwjelaa/AGENTS.md,fwjelaa/AGENTS.md,public,note,fwjelaa,2633,c971279dabd2ea3cf4017b45eb2a8e4845c5b0262f76b01751b404f68215c401
+fwjelaa-vault-0.1.0-new.zip,fwjelaa/CHANGELOG.md,fwjelaa/CHANGELOG.md,public,note,fwjelaa,239,784eb24c13c04653637965ec1a84ee2dd38a9ad0dc33c24c3ad9f2e675b95571
+fwjelaa-vault-0.1.0-new.zip,fwjelaa/LICENSE.md,fwjelaa/LICENSE.md,public,note,fwjelaa,1495,60d72da593937a3400dd7af10330c8d56b69002c6550a9ad7709a109be96655b
+fwjelaa-vault-0.1.0-new.zip,fwjelaa/README.md,fwjelaa/README.md,public,note,fwjelaa,3531,14e2a508872e9716b10ec38b29542b7bc7fb5ae05badb893fca247d6fb842f13

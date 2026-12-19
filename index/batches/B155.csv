@@ -1,0 +1,13 @@
+source_archive,archive_path,relative_path,distribution,kind,section,bytes,sha256
+fwjelaa-vault-0.1.0-new.zip,fwjelaa/skills/quality-score/recipes/ui.md,fwjelaa/skills/quality-score/recipes/ui.md,public,recipe,fwjelaa/skills,344,e8f1c1933f84dbaa1662b7c73c8bedc71922d08bd326ea9f7b420f5c9a3f9a85
+fwjelaa-vault-0.1.0-new.zip,fwjelaa/skills/quality-score/recipes/vfx.md,fwjelaa/skills/quality-score/recipes/vfx.md,public,recipe,fwjelaa/skills,4300,47d3e5847ce3e623a87d2d99836b66105e33145fc6377e7afb4412edce99f0cf
+fwjelaa-vault-0.1.0-new.zip,fwjelaa/skills/quality-score/recipes/world.md,fwjelaa/skills/quality-score/recipes/world.md,public,recipe,fwjelaa/skills,350,6b289a104275fb77f38006d818be7a8ae6956a496d661a82a3d77a87b2cc4b71
+fwjelaa-vault-0.1.0-new.zip,fwjelaa/skills/quality-score/rubrics/animation.md,fwjelaa/skills/quality-score/rubrics/animation.md,public,rubric,fwjelaa/skills,1785,fb24ba9f47423c5ec6d13a5647d29486d09083edcca5c2293ed35f81f71c3a3b
+fwjelaa-vault-0.1.0-new.zip,fwjelaa/skills/quality-score/rubrics/material.md,fwjelaa/skills/quality-score/rubrics/material.md,public,rubric,fwjelaa/skills,4062,3e4674dce2c2c04e0293961493d1b0277f521d1faa8013f0964423e469a78e4f
+fwjelaa-vault-0.1.0-new.zip,fwjelaa/skills/quality-score/rubrics/model.md,fwjelaa/skills/quality-score/rubrics/model.md,public,rubric,fwjelaa/skills,3193,4ef61d9e9b578cbb37ee1fb2bdf57bf3c07ee14453d98378be71ee869a0a9c73
+fwjelaa-vault-0.1.0-new.zip,fwjelaa/skills/quality-score/rubrics/sky.md,fwjelaa/skills/quality-score/rubrics/sky.md,public,rubric,fwjelaa/skills,3724,57e5d770f7a7ee5f4bab6802be377085cd52fbb00a42de806f093614e41a1cc9
+fwjelaa-vault-0.1.0-new.zip,fwjelaa/skills/quality-score/rubrics/system.md,fwjelaa/skills/quality-score/rubrics/system.md,public,rubric,fwjelaa/skills,1460,0c65324bb2135fcd5c19a6bf1b19be3014a9f95033936463fb4dfe2240b5b8de
+fwjelaa-vault-0.1.0-new.zip,fwjelaa/skills/quality-score/rubrics/tutorial.md,fwjelaa/skills/quality-score/rubrics/tutorial.md,public,rubric,fwjelaa/skills,2690,338c9d145a4e262d9db0a27183a13306815f11541e2a8e5703bed75dc3595fc7
+fwjelaa-vault-0.1.0-new.zip,fwjelaa/skills/quality-score/rubrics/ui.md,fwjelaa/skills/quality-score/rubrics/ui.md,public,rubric,fwjelaa/skills,1178,8c1f57c904d838f89641d96cf79bcbb4fe79b90bb526e7ebec113694f22faf8f
+fwjelaa-vault-0.1.0-new.zip,fwjelaa/skills/quality-score/rubrics/vfx.md,fwjelaa/skills/quality-score/rubrics/vfx.md,public,rubric,fwjelaa/skills,1663,3efe3882e21585544ff0555822626b844314caee04578c844015588037b601f3
+fwjelaa-vault-0.1.0-new.zip,fwjelaa/skills/quality-score/rubrics/world.md,fwjelaa/skills/quality-score/rubrics/world.md,public,rubric,fwjelaa/skills,1190,81d817baa63938ba49017f7aeb723c765ed03da577400e8563f8b1cfdfc5a7ee

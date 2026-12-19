@@ -1,0 +1,10 @@
+source_archive,archive_path,relative_path,distribution,kind,section,bytes,sha256
+fwjelaa-vault-0.1.0-new.zip,fwjelaa/agents/arbiter.md,fwjelaa/agents/arbiter.md,public,note,fwjelaa/agents,1976,42e5dc5500596aa906ccf9e34b0fcf5a083b409438f76cf34381620e7b92e5a7
+fwjelaa-vault-0.1.0-new.zip,fwjelaa/agents/council-chair.md,fwjelaa/agents/council-chair.md,public,note,fwjelaa/agents,1128,3b2fa6b8536a3991d79eb0ee23c412e9e4afbb19d7011fe8b27b1b61e3d9497c
+fwjelaa-vault-0.1.0-new.zip,fwjelaa/agents/council-member.md,fwjelaa/agents/council-member.md,public,note,fwjelaa/agents,1502,72679842400b05de78e2c5356f9f037207c180c18c046e6bcd9ccd8226c6360b
+fwjelaa-vault-0.1.0-new.zip,fwjelaa/agents/fwjelaa-lookup.md,fwjelaa/agents/fwjelaa-lookup.md,public,note,fwjelaa/agents,2953,51c4db560e399b260e939f6f279568ea1d97b046ff43cae882be3eba7590a211
+fwjelaa-vault-0.1.0-new.zip,fwjelaa/agents/market-analyst.md,fwjelaa/agents/market-analyst.md,public,note,fwjelaa/agents,2183,44bf828be2834d58a0383ae23a4ba697585ef1a22c90e432ab2e829a95b6a148
+fwjelaa-vault-0.1.0-new.zip,fwjelaa/agents/red-team.md,fwjelaa/agents/red-team.md,public,note,fwjelaa/agents,2355,a7c40c38adee74688afec5eef47b2faeb2092195e14230ec74f2d0e09a3d547b
+fwjelaa-vault-0.1.0-new.zip,fwjelaa/agents/retention-architect.md,fwjelaa/agents/retention-architect.md,public,note,fwjelaa/agents,2210,da07b2f80134a2235ca9264fde6a472d0e6d61cbc54836a4ba0c1238514b53bc
+fwjelaa-vault-0.1.0-new.zip,fwjelaa/agents/revenue-modeler.md,fwjelaa/agents/revenue-modeler.md,public,note,fwjelaa/agents,2420,a75ca2fbf6e1851bb942862e21a6b7f2e8d5f4ea8118938d886b8fcfb29a55c0
+fwjelaa-vault-0.1.0-new.zip,fwjelaa/agents/scope-auditor.md,fwjelaa/agents/scope-auditor.md,public,note,fwjelaa/agents,2526,e28c486728fc2bbd9f4c99729a682cc6720a61a765e30aaf58e0aff00abec91d

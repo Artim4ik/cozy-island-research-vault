@@ -1,0 +1,8 @@
+source_archive,archive_path,relative_path,distribution,kind,section,bytes,sha256
+fwjelaa-vault-0.1.0-new.zip,fwjelaa/commands/assets.md,fwjelaa/commands/assets.md,public,note,fwjelaa/commands,621,275a6fb5b272053d3dc6592be67fb4d1d84c9235b205bf2b052089893551e98b
+fwjelaa-vault-0.1.0-new.zip,fwjelaa/commands/audit.md,fwjelaa/commands/audit.md,public,note,fwjelaa/commands,4806,4be8e143d99e544d2d838a81466873cbbded9b33e9a17cb90c022b6972e46b79
+fwjelaa-vault-0.1.0-new.zip,fwjelaa/commands/council.md,fwjelaa/commands/council.md,public,note,fwjelaa/commands,425,8176ff50cb87a863dc865421355ad2fb0daa4295c4f291d641efaece410dea8b
+fwjelaa-vault-0.1.0-new.zip,fwjelaa/commands/debate.md,fwjelaa/commands/debate.md,public,note,fwjelaa/commands,3239,dfe8eb5f7fe4536deb66bceb356cf2f1cd0939273358101a71a3db753572c9d6
+fwjelaa-vault-0.1.0-new.zip,fwjelaa/commands/learn.md,fwjelaa/commands/learn.md,public,note,fwjelaa/commands,758,e089a5bf274b33e7e194b1f91202b0577fc6158966fee6348ebd5c4df0202260
+fwjelaa-vault-0.1.0-new.zip,fwjelaa/commands/new-system.md,fwjelaa/commands/new-system.md,public,note,fwjelaa/commands,2626,fbce29c3b0b681e5d33e0d4027e607e38600271096539ec35c001d8150daa671
+fwjelaa-vault-0.1.0-new.zip,fwjelaa/commands/trend-game.md,fwjelaa/commands/trend-game.md,public,note,fwjelaa/commands,442,3533d0ed021c3951b2c1ce6e57a14fe5a7d713fb435604fec1a7a4488ed75eae

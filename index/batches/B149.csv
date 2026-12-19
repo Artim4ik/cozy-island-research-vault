@@ -1,0 +1,7 @@
+source_archive,archive_path,relative_path,distribution,kind,section,bytes,sha256
+fwjelaa-vault-0.1.0-new.zip,fwjelaa/hooks/README.md,fwjelaa/hooks/README.md,public,note,fwjelaa/hooks,10641,7861bb1615e16935acdbbf14f644071dc8f7e39b6cd4e2f8819bd105a34150ce
+fwjelaa-vault-0.1.0-new.zip,fwjelaa/hooks/hooks.json,fwjelaa/hooks/hooks.json,public,resource,fwjelaa/hooks,899,ddcbc9a219f62c155e03fe05e0380e77306a7034d2b93d7cc8d228d179a3abb2
+fwjelaa-vault-0.1.0-new.zip,fwjelaa/hooks/scripts/fwjelaa-check.awk,fwjelaa/hooks/scripts/fwjelaa-check.awk,public,code,fwjelaa/hooks,30031,e0765ee7d18669c78d090bb55c59f0e0cf5350c9f0af74c1c8d5eb47a15f25bc
+fwjelaa-vault-0.1.0-new.zip,fwjelaa/hooks/scripts/fwjelaa-check.ps1,fwjelaa/hooks/scripts/fwjelaa-check.ps1,public,resource,fwjelaa/hooks,32912,57a66f45025c0e189d8023c2d55c8678dd9d23c10145320b7877b47c4d345c5a
+fwjelaa-vault-0.1.0-new.zip,fwjelaa/hooks/scripts/fwjelaa-check.sh,fwjelaa/hooks/scripts/fwjelaa-check.sh,public,code,fwjelaa/hooks,2308,5f822acaac4e340f445806ea9321dff055d44b44b10ca64525ec770f20ee119f
+fwjelaa-vault-0.1.0-new.zip,fwjelaa/hooks/scripts/rules.tsv,fwjelaa/hooks/scripts/rules.tsv,public,resource,fwjelaa/hooks,5530,9d94088e7ae745f2f3e7d9cd701b9a69d227a27f7dae6f76e1ab6036eb3de4d1

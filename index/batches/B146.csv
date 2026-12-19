@@ -1,0 +1,11 @@
+source_archive,archive_path,relative_path,distribution,kind,section,bytes,sha256
+fwjelaa-vault-0.1.0-new.zip,fwjelaa/benchmark/DESIGN.md,fwjelaa/benchmark/DESIGN.md,public,note,fwjelaa/benchmark,7940,574f1daa2a9b778671abecdc32a8db4d36af6d8e635996c62ae775a111104b15
+fwjelaa-vault-0.1.0-new.zip,fwjelaa/benchmark/README.md,fwjelaa/benchmark/README.md,public,note,fwjelaa/benchmark,4554,4705473202b08c3a17aca2eee360fc5110f19781f0bde73754ed45cc8bf5daca
+fwjelaa-vault-0.1.0-new.zip,fwjelaa/benchmark/grading.md,fwjelaa/benchmark/grading.md,public,note,fwjelaa/benchmark,3959,f958a246a4bca0614084f2c09462d6cf446b4786039e4ed3fc63a05162da1e80
+fwjelaa-vault-0.1.0-new.zip,fwjelaa/benchmark/questions.json,fwjelaa/benchmark/questions.json,public,resource,fwjelaa/benchmark,30033,1a528d2a461e4cd33510e1c1530b30d3e497120a7c022d419bcbb6bc94298ed1
+fwjelaa-vault-0.1.0-new.zip,fwjelaa/benchmark/questions_b.json,fwjelaa/benchmark/questions_b.json,public,resource,fwjelaa/benchmark,22971,6e2e664cd54f4ab84310c6ec4094ca6c9d2b17257ab6bb716fc7d407be02e1c4
+fwjelaa-vault-0.1.0-new.zip,fwjelaa/benchmark/questions_c.json,fwjelaa/benchmark/questions_c.json,public,resource,fwjelaa/benchmark,27910,b24d8f6899394fdf2537c7c1d0ebff8038a8d61aa4407de9afb09de4a431ddf4
+fwjelaa-vault-0.1.0-new.zip,fwjelaa/benchmark/questions_d.json,fwjelaa/benchmark/questions_d.json,public,resource,fwjelaa/benchmark,34868,6d4a57028c41f4082a44a5fd1b8c4722c53cf861188768a615be3bef72525fa9
+fwjelaa-vault-0.1.0-new.zip,fwjelaa/benchmark/questions_e.json,fwjelaa/benchmark/questions_e.json,public,resource,fwjelaa/benchmark,31991,25117208b48de165435098da3d78e9b808e7dea2edd35faf4c207c699eea3000
+fwjelaa-vault-0.1.0-new.zip,fwjelaa/benchmark/questions_f.json,fwjelaa/benchmark/questions_f.json,public,resource,fwjelaa/benchmark,14274,3df0d1f16ed361a1e9610a6327535cd926b5554b08492801a9d3022b8d837b66
+fwjelaa-vault-0.1.0-new.zip,fwjelaa/benchmark/v2_aggregate.py,fwjelaa/benchmark/v2_aggregate.py,public,code,fwjelaa/benchmark,5870,5e247cb48fd65fe1088d37663dcf858d411c9f265157c6cbbd907f5b1cd8f8fe

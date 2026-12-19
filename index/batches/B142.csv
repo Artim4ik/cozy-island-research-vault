@@ -1,0 +1,3 @@
+source_archive,archive_path,relative_path,distribution,kind,section,bytes,sha256
+fwjelaa-vault-0.1.0-new.zip,fwjelaa/.claude-plugin/marketplace.json,fwjelaa/.claude-plugin/marketplace.json,public,resource,fwjelaa/.claude-plugin,340,2484c6153fb77e5bd33d42c9e78988e200a4830ac195f7e07521b1c6a84be022
+fwjelaa-vault-0.1.0-new.zip,fwjelaa/.claude-plugin/plugin.json,fwjelaa/.claude-plugin/plugin.json,public,resource,fwjelaa/.claude-plugin,430,736ec597f10ed991a53a82007d20b0293386623e22a1f8d3dce84b9c9d22fcfe
